@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Student Registration</h2>
+    <form action="#" method="POST">
+      
+      <!-- Full Name -->
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter student full name" required>
+      </div>
+
+      <!-- Roll No & Student ID (Side-by-Side) -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="rollno">Roll No</label>
+          <input type="text" id="rollno" name="rollno" placeholder="e.g., 24CS001" required>
+        </div>
+
+        <div class="form-group">
+          <label for="student-id">Student ID</label>
+          <input type="text" id="student-id" name="student_id" placeholder="e.g., STU1045" required>
+        </div>
+      </div>
+
+      <!-- Education & Course (Side-by-Side) -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="education">Education Level</label>
+          <select id="education" name="education" required>
+            <option value="" disabled selected>Select level</option>
+            <option value="undergraduate">Undergraduate</option>
+            <option value="postgraduate">Postgraduate</option>
+            <option value="diploma">Diploma</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="course">Course</label>
+          <select id="course" name="course" required>
+            <option value="" disabled selected>Select course</option>
+            <option value="btech">B.Tech</option>
+            <option value="mtech">M.Tech</option>
+            <option value="bca">BCA</option>
+            <option value="mca">MCA</option>
+            <option value="bsc">B.Sc</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Branch -->
+      <div class="form-group">
+        <label for="branch">Branch / Specialization</label>
+        <select id="branch" name="branch" required>
+          <option value="" disabled selected>Select branch</option>
+          <option value="cse">Computer Science & Engineering (CSE)</option>
+          <option value="it">Information Technology (IT)</option>
+          <option value="ece">Electronics & Communication (ECE)</option>
+          <option value="ee">Electrical Engineering (EE)</option>
+          <option value="me">Mechanical Engineering (ME)</option>
+          <option value="ce">Civil Engineering (CE)</option>
+        </select>
+      </div>
+
+      <!-- Year & Age (Side-by-Side) -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="year">Academic Year</label>
+          <select id="year" name="year" required>
+            <option value="" disabled selected>Select year</option>
+            <option value="1">1st Year</option>
+            <option value="2">2nd Year</option>
+            <option value="3">3rd Year</option>
+            <option value="4">4th Year</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="age">Age</label>
+          <input type="number" id="age" name="age" min="15" max="60" placeholder="e.g., 19" required>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn">Register Student</button>
+
+    </form>
+  </div>
+
+</body>
+</html>
